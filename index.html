@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Noticiero</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Noticiero</h1>
+      <button id="refreshBtn" class="refresh-btn">Actualizar</button>
+    </header>
+
+    <main>
+      <div id="loading" class="loading hidden">Cargando noticias...</div>
+      <div id="error" class="error hidden"></div>
+      <div id="newsContainer" class="news-container"></div>
+    </main>
+
+    <!-- Modal de notici -->
+    <div id="newsModal" class="modal hidden">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2 id="modalTitle"></h2>
+        <img id="modalImage" src="" alt="" class="modal-image" />
+        <p id="modalAuthor" class="modal-author"></p>
+        <p id="modalDate" class="modal-date"></p>
+        <p id="modalContent" class="modal-content-text"></p>
+        <a id="modalLink" href="#" target="_blank" class="modal-link">
+          Ir al artículo
+        </a>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
